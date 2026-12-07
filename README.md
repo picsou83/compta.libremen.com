@@ -38,15 +38,16 @@ Fiable, rapide et intuitif, il permet de gérer toute la comptabilité général
 
 | Catégorie | Fonctionnalités |
 | :--- | :--- |
-| 📘 **Comptabilité Générale** | Journal général, plan comptable, grand livre, balance, export **FEC** |
-| 📊 **Analyse & Clôture** | Module Bilan (formules personnalisées), détection d’anomalies comptables |
-| ⚡ **Saisie & Productivité** | Recherche et ajout d’écritures simplifiés, écritures récurrentes, tâches automatiques |
-| 📥 **Automatisation** | **OCR** + import CSV |
-| 📁 **GED (Documents)** | Upload, archivage et association de pièces justificatives aux écritures |
-| 💼 **Gestion des Frais** | Notes de frais (génération automatique d’écritures + impression PDF) |
-| 💰 **Finances** | Calculs et écritures automatiques des intérêts CCA |
-| 🏠 **Gestion Immobilière** | Gestion des baux, logements et quittances |
-| ✉️ **Outils intégrés** | Module de gestion des emails, impressions PDF (balance et grand livre) |
+| 📘 **Comptabilité Générale** | Journal général, plan comptable, grand livre, balance, **lettrage automatique**, export **FEC** |
+| 🧮 **Comptabilité Analytique** | Gestion des sections analytiques, balance analytique (export CSV) et grands livres analytiques |
+| 📊 **Analyse & Clôture** | Module Bilan / Liasse (formules personnalisées), détection d’anomalies, verrouillage complet des exercices clôturés |
+| ⚡ **Saisie & Productivité** | Saisie rapide & scénarios personnalisés, écritures récurrentes, automatisations périodiques, mémo, check-lists & notes |
+| 📥 **Imports & OCR** | Import **FEC / CSV** par lots (prévisualisation & historique réversible), **OCR** bancaire, OFX et relevés **CTO Saxo** |
+| 📁 **GED (Documents)** | Upload multiple, tags, édition PDF (fusion, rotation, découpe), archivage et liaison aux écritures |
+| 💼 **Gestion des Frais** | Notes de frais et barèmes kilométriques (génération d’écritures + impression PDF) |
+| 💰 **Finances & Patrimoine** | **Immobilisations & amortissements**, gestion des **emprunts** (échéanciers & événements), intérêts CCA |
+| 🏠 **Gestion Immobilière** | Gestion des baux, logements, locataires et génération des quittances |
+| ✉️ **Outils intégrés** | Envoi d’e-mails avec modèles, impressions PDF, **export/import complet de société** (`.tar.gz`) |
 | 🐳 **Déploiement** | Docker prêt à l’emploi pour Linux / Windows (WSL) / Cloud |
 
 > ⚠️ Ce projet **n’est pas affilié** au logiciel original.  
